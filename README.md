@@ -7,10 +7,12 @@
 Drop a skill folder into `.claude/skills/` and Claude Code loads it automatically, matching it to your request by its `description`.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-3-39d353.svg)](#skills)
+[![Skills](https://img.shields.io/badge/skills-4-39d353.svg)](#skills)
 [![Tested](https://img.shields.io/badge/quora--answer--composer-11%20tests%20passing-brightgreen.svg)](skills/quora-answer-composer/tests/test_validate_quora_draft.py)
 
 [What this is](#what-this-is) · [Skills](#skills) · [Install](#install) · [How Claude picks a skill](#how-claude-picks-a-skill) · [FAQ](#faq)
+
+Built by [Raj Bhadane](https://commitment.live/raj-bhadane) at [Indigen Services](https://indigenservices.com), Nashik.
 
 </div>
 
